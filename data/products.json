@@ -1,0 +1,10 @@
+[
+  { "productId": 1,   "searchTerm": "notebook", "category": "Computers", "quantity": 1 },
+  { "productId": 10,  "searchTerm": "notebook", "category": "Computers", "quantity": 2 },
+  { "productId": 25,  "searchTerm": "pro",      "category": null,        "quantity": 1 },
+  { "productId": 40,  "searchTerm": "mouse",    "category": null,        "quantity": 3 },
+  { "productId": 60,  "searchTerm": "teclado",  "category": null,        "quantity": 1 },
+  { "productId": 75,  "searchTerm": "monitor",  "category": null,        "quantity": 2 },
+  { "productId": 90,  "searchTerm": "pro",      "category": "Computers", "quantity": 1 },
+  { "productId": 100, "searchTerm": "notebook", "category": null,        "quantity": 1 }
+]
